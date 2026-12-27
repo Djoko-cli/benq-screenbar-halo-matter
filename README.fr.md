@@ -578,3 +578,16 @@ PCB à `b4shful`, sur le
 Halo Compagnon embarque [Sparkle](https://sparkle-project.org) 2.10.0 (les
 mises à jour automatiques), sous licence MIT ; le texte de la licence est livré
 dans le `.dmg`, à côté de l'app (`Sparkle-LICENSE.txt`).
+
+## Licence
+
+| Quoi | Licence |
+|---|---|
+| Tout ce qui n'est pas cité ci-dessous | [MIT](LICENSE) |
+| Boîtier et câblage : `hardware/`, `docs/WIRING.md`, `docs/WIRING.fr.md`, `docs/images/cablage-boitier-*.svg` | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt), voir [hardware/NOTICE.md](hardware/NOTICE.md) |
+| Pilote radio : `src/bc5602.h`, `src/bc5602.cpp` | **Aucune licence accordée** : porté depuis le projet de [kuzmin-no](https://github.com/kuzmin-no/BenQ_ScreenBar_HALO_2_HA_integration), qui n'a pas de licence |
+| Code tiers | Voir [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
+
+MIT : chacun peut utiliser, modifier et vendre le code, à condition de garder la mention d'auteur et de
+licence. CERN-OHL-W : chacun peut fabriquer et vendre l'objet, à condition de donner à l'acheteur les plans
+ou leur adresse, et de publier les modifications des plans. Le nom et le logo du projet n'en font pas partie.
