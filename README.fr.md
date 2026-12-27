@@ -227,6 +227,7 @@ Les fichiers sont dans [hardware/boitier](hardware/boitier) :
 
 | Fichier | Pièce |
 |---|---|
+| `halo-bridge-housing.scad` | source OpenSCAD des quatre pièces, pour les modifier |
 | `halo-bridge-housing.3mf` | projet Bambu Studio : les quatre pièces, déjà placées |
 | `Back.stl` | fond (70,7 × 31,6 × 8,2 mm) : la face visible, gravée « Halo » |
 | `Front.stl` | couvercle (70,7 × 31,6 × 7,0 mm) : contre le bureau, clipsé ; ses ressorts plaquent les cartes |
@@ -554,7 +555,7 @@ docs/BRIEF-BOITIER.md     brief du boitier imprime 3D
 docs/PISTES-FUTURES.md    idees hors du perimetre actuel
 docs/ETUDE-THREAD-COMPAGNON.md  etude du transport reseau et de l'app compagnon
 apps/macos/               app compagnon macOS (SwiftUI) : USB et reseau Thread
-hardware/boitier/         boîtier imprimé en 3D : projet 3MF et 4 pièces STL
+hardware/boitier/         boîtier imprimé en 3D : source OpenSCAD, projet 3MF et 4 pièces STL
 tools/test_halo1.sh       tests hote du protocole Halo 1, de la surveillance du module, de la LED d'etat, du bouton BOOT et du protocole JSON, sans carte
 tools/json_check.py       verifie des lignes machine capturees (et les exemples de docs/PROTOCOLE-JSON.md)
 tools/git_rev.py          revision git pour FW_GIT_REV (drapeau dynamique de PlatformIO)

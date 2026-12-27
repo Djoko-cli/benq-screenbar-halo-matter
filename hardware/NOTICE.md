@@ -11,7 +11,8 @@ QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-W v2 for a
 Source location: https://github.com/Djoko-cli/benq-screenbar-halo-matter
 
 This notice covers `hardware/`, `docs/WIRING.md`, `docs/WIRING.fr.md` and `docs/images/cablage-boitier-*.svg`.
-Interfaces between the boards: [docs/WIRING.md](../docs/WIRING.md).
+Interfaces between the boards: [docs/WIRING.md](../docs/WIRING.md). Board and connector dimensions:
+[boitier/halo-bridge-housing.scad](boitier/halo-bridge-housing.scad).
 
 ---
 
@@ -20,4 +21,5 @@ foi). Chacun peut les copier, les modifier, fabriquer l'objet et le vendre, à c
 adresse avec l'objet, et de publier ses modifications sous la même licence. Ils sont fournis sans aucune garantie.
 
 Cette mention couvre `hardware/`, `docs/WIRING.md`, `docs/WIRING.fr.md` et `docs/images/cablage-boitier-*.svg`.
-Raccords entre les cartes : [docs/WIRING.fr.md](../docs/WIRING.fr.md).
+Raccords entre les cartes : [docs/WIRING.fr.md](../docs/WIRING.fr.md). Cotes des cartes et des prises :
+[boitier/halo-bridge-housing.scad](boitier/halo-bridge-housing.scad).
