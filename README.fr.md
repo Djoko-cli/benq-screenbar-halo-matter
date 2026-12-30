@@ -586,7 +586,7 @@ dans le `.dmg`, à côté de l'app (`Sparkle-LICENSE.txt`).
 |---|---|
 | Tout ce qui n'est pas cité ci-dessous | [MIT](LICENSE) |
 | Boîtier et câblage : `hardware/`, `docs/WIRING.md`, `docs/WIRING.fr.md`, `docs/images/cablage-boitier-*.svg` | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt), voir [hardware/NOTICE.md](hardware/NOTICE.md) |
-| Pilote radio : `src/bc5602.h`, `src/bc5602.cpp` | **Aucune licence accordée** : porté depuis le projet de [kuzmin-no](https://github.com/kuzmin-no/BenQ_ScreenBar_HALO_2_HA_integration), qui n'a pas de licence |
+| Pilote radio : `src/bc5602.h`, `src/bc5602.cpp` | [MIT](LICENSE), porté depuis le projet de [kuzmin-no](https://github.com/kuzmin-no/BenQ_ScreenBar_HALO_2_HA_integration) (MIT), voir [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
 | Code tiers | Voir [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
 
 MIT : chacun peut utiliser, modifier et vendre le code, à condition de garder la mention d'auteur et de

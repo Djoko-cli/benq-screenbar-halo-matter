@@ -587,7 +587,7 @@ updates), under the MIT license; the text of the license is shipped in the
 |---|---|
 | Everything not listed below | [MIT](LICENSE) |
 | Enclosure and wiring: `hardware/`, `docs/WIRING.md`, `docs/WIRING.fr.md`, `docs/images/cablage-boitier-*.svg` | [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt), see [hardware/NOTICE.md](hardware/NOTICE.md) |
-| Radio driver: `src/bc5602.h`, `src/bc5602.cpp` | **No license granted**: ported from the project of [kuzmin-no](https://github.com/kuzmin-no/BenQ_ScreenBar_HALO_2_HA_integration), which has no license |
+| Radio driver: `src/bc5602.h`, `src/bc5602.cpp` | [MIT](LICENSE), ported from the project of [kuzmin-no](https://github.com/kuzmin-no/BenQ_ScreenBar_HALO_2_HA_integration) (MIT), see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
 | Third-party code | See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
 
 MIT: anyone may use, modify and sell the code, provided the copyright and license notice is kept.
